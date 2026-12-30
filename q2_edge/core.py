@@ -1,4 +1,4 @@
-"""Gaussian, gradients, both NMS variants, classification and BFS are explicit."""
+"""Canny 五步流程与 LoG 过零检测。"""
 from collections import deque
 import numpy as np
 from q1_conv_freq.core import gaussian_vector, convolve_separable, convolve2d, sobel_gradients

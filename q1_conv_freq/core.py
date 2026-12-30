@@ -1,4 +1,4 @@
-"""Core convolution is implemented here; no library filter is used."""
+"""二维卷积、可分离卷积和中心化傅里叶变换。"""
 import numpy as np
 
 def gaussian_vector(k, sigma):

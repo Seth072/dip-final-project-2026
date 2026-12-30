@@ -1,4 +1,4 @@
-"""Shared I/O and plotting helpers. Algorithm code lives in each question folder."""
+"""图像读写、绘图与实验记录。"""
 from pathlib import Path
 import csv
 import json

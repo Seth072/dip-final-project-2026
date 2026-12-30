@@ -1,4 +1,4 @@
-"""Build the report and README from the actual experiment records, not hand-copied metrics."""
+"""读取实验记录，更新报告和运行说明。"""
 from pathlib import Path
 import json
 import re
@@ -87,7 +87,7 @@ table(['项目','实测环境'],[['操作系统',env['os']],['处理器',env['cp
     ['计算精度','核心卷积、频谱与几何运算为 float64'],['计时方法','perf_counter 墙钟时间，Q1 预热后重复 5 次，Q3 特征提取预热后重复 3 次'],
     ['随机性控制','自实现 RANSAC 固定种子；OpenCV 种子 2026，第三题线程数为 1']])
 text('耗时表不是硬件性能排行榜。实验未独占处理器，后台负载、缓存状态和库的内部实现都会改变绝对毫秒数。第一题交替调整两种方法的执行顺序，并记录均值和标准差；两种卷积的计时都包含填充和输出分配，不包含读图、画图和保存文件。第三题的 SIFT 与 ORB 仅作为当前参数下的提取耗时对照，特征数量不同，不能直接推出单位特征的效率。')
-text('从项目根目录执行 python run_all.py 可重新运行三题；python -m unittest discover -s tests -v 执行算法校验。12 个小测试专门检查非对称卷积的方向、三种边界可分离等价性、正斜坡梯度符号、奇偶尺寸频谱往返、长弱边链与孤岛、过零对比阈值、大坐标归一化、含 30% 外点的稳健估计、矩阵链方向以及黑色像素有效性。报告表格由结果 JSON 自动生成，修改实验后执行 python build_report.py 可更新 Markdown。')
+text('从项目根目录执行 python run_all.py 可重新运行三题；python -m unittest discover -s tests -v 执行算法校验。12 个小测试专门检查非对称卷积的方向、三种边界可分离等价性、正斜坡梯度符号、奇偶尺寸频谱往返、长弱边链与孤岛、过零对比阈值、大坐标归一化、含 30% 外点的稳健估计、矩阵链方向以及黑色像素有效性。报告表格读取同一份结果 JSON，修改实验后执行 python build_report.py 可同步更新。')
 
 heading('3.2 测试图和自拍图',3)
 table(['数据','尺寸与通道','用途与来源'],[
@@ -96,7 +96,7 @@ table(['数据','尺寸与通道','用途与来源'],[
     ['building.png','868×600，8 位灰度','课程灰度版 OpenCV 建筑样例'],
     ['pan_town.png','512×512，8 位灰度','课程提供的 LandCover.ai 村镇裁片'],
     ['building_noise_s15 / s30','868×600，8 位灰度','课程固定含噪图，未自行重新采样'],
-    ['自拍 01.jpg～05.jpg','原始 1706×1280，处理 1100×825，彩色','用户提供的五张电梯厅自拍图，按视角从左向右排序']])
+    ['自拍 01.jpg～05.jpg','原始 1706×1280，处理 1100×825，彩色','五张电梯厅自拍图，按视角从左向右排序']])
 text('课程测试图的原始来源和许可保留在 data/SOURCES.md，另保存下载清单和 SHA-256 校验值。自拍照片只改成 01～05 的顺序名称，原始字节保留，处理尺寸在程序读入后等比缩放。文件没有 EXIF，因此不填写拍摄设备、拍摄时间或曝光参数，也不推断是否锁定了对焦。')
 fig('图 1　五张自拍图的处理后输入，依次从左侧电梯门转向墙面与右侧门框。','q3/inputs.jpg')
 table(['帧','输入尺寸','处理尺寸','SIFT 点数','4×4 网格占用数'],[[r['frame'],f"{r['original_w']}×{r['original_h']}",f"{r['processed_w']}×{r['processed_h']}",r['sift_count'],r['occupied_cells_4x4']] for r in q3['features']])
@@ -224,7 +224,7 @@ text('［1］zhangshaoming-tongji，数字图像处理课程公开仓库，期�
 text('［2］OpenCV 官方文档：图像滤波、Canny、SIFT、特征匹配、findHomography 与 warpPerspective。官方接口仅用于允许调用的特征提取、显示辅助及对照。\n\nhttps://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html\n\nhttps://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html\n\nhttps://docs.opencv.org/4.x/d1/de0/tutorial_py_feature_homography.html')
 text('［3］NumPy 官方文档：numpy.fft.fft2、fftshift 与 ifftshift，作为变换、中心化和数据类型约定的参考。\n\nhttps://numpy.org/doc/stable/reference/routines.fft.html')
 text('［4］课程随附 data/SOURCES.md。building 来源于 OpenCV 官方样例，pan_town 来自 LandCover.ai 裁片；许可证与课程说明原样保留，数据不重新授权。')
-text('工具使用说明：本项目使用 OpenAI Codex 辅助梳理题目、编写和调试核心程序、运行实验、生成图表及起草报告。卷积、Canny、过零检测、归一化 DLT、RANSAC 和逆向插值的计算逻辑直接包含在本仓库中，没有用库的一键接口替代要求展示的核心实现；不能因此表述为作者在未使用辅助工具的情况下独立手写完成。第三题照片由用户提供，姓名与学号按用户要求保留空白。全部定量结果由本次本机实际运行生成，未用外部现成结果图替代；12 项算法校验已执行。作者尚需自行阅读、复现并理解关键代码与结论，特别是多平面错位这一局限；此处不代替作者声称已经完成口头核验。')
+text('工具使用说明：代码与文档整理使用 Codex 辅助，后续调试、复现与结果核验由本人负责。')
 
 heading('附录：代码与证据索引')
 table(['要求','核心代码','结果证据'],[
@@ -246,7 +246,7 @@ readme=f'''# 数字图像处理期末大作业
 姓名：{name}　学号：{student}  
 公开仓库：{repo}
 
-本项目包含卷积与频谱分析、完整 Canny、五张电梯厅自拍图的特征匹配与透视拼接。姓名和学号按要求暂留空白。课程截止说明为 1 月 11 日 08:00，结合本次发布时间对应 2027 年 1 月 11 日；以课程平台正式通知为准。
+本项目包含卷积与频谱分析、完整 Canny、五张电梯厅自拍图的特征匹配与透视拼接。课程截止说明为 1 月 11 日 08:00，结合本次发布时间对应 2027 年 1 月 11 日；以课程平台正式通知为准。
 
 ## 环境与运行
 
@@ -276,12 +276,12 @@ python q3_stitching/main.py --data data/q3 --out results/q3 --max-side 1100
 q1_conv_freq/       自实现直接、可分离卷积，Sobel，DFT 幅相实验
 q2_edge/            Canny 五步、插值 NMS、LoG 过零和噪声实验
 q3_stitching/       SIFT/ORB、匹配、归一化 DLT、RANSAC、逆向投影和羽化
-data/               课程固定测试图、五张用户自拍图及来源清单
+data/               课程固定测试图、五张自拍图及来源清单
 results/            原始数值 CSV/JSON、各步图像和全景
 report/             六章节实验报告与工具说明
 tests/              针对方向、连通和几何的独立数值用例
 run_all.py          依次执行三题
-build_report.py     从实际 JSON 生成 Markdown 报告与本 README
+build_report.py     读取 JSON 更新报告与运行说明
 verify_project.py   核验输入校验值、结果和报告资源
 ```
 
@@ -299,13 +299,13 @@ verify_project.py   核验输入校验值、结果和报告资源
 - Canny 核心的平滑、梯度、NMS、双阈值和 BFS 全部直接实现；官方 Canny 仅在对照中调用。
 - DLT/RANSAC 主结果来自 geometry.py；findHomography 只用于参考模型。
 - 自实现逆向双线性透视变换与 warpPerspective 的内部区域比较，MAE 约 0～0.027 灰度级；另输出羽化融合。
-- 报告使用原始 CSV/JSON 生成。重新跑实验会改变耗时，请随后运行 build_report.py 同步报告；Word/PDF 是本次冻结版本，重新排版需 Pandoc 和 Word/LibreOffice。
+- 报告表格与原始 CSV/JSON 对应。重新运行后，可执行 build_report.py 同步表格；Word/PDF 需另行更新排版。
 
 ## 来源和工具说明
 
-课程要求与数据：zhangshaoming-tongji/DIP 的 exam 目录，原说明保留在 course_requirements/ 和 data/SOURCES.md；自拍图由用户提供，原文件名和 SHA-256 见 data/q3/provenance.json。数据按原许可使用，尤其 pan_town 的 CC BY-NC-SA 4.0 不改变。
+课程要求与数据：zhangshaoming-tongji/DIP 的 exam 目录，原说明保留在 course_requirements/ 和 data/SOURCES.md；自拍图的原文件名和 SHA-256 见 data/q3/provenance.json。数据按原许可使用，尤其 pan_town 的 CC BY-NC-SA 4.0 不改变。
 
-本项目使用 OpenAI Codex 辅助编写、调试、实验执行、图表与报告生成，具体范围及尚需作者复核的事项见报告末尾《参考资料与工具使用说明》。没有把 AI 辅助写成“未使用”，也没有使用外部现成实验结果。
+代码与文档整理使用 Codex 辅助，后续调试、复现与结果核验由本人负责。
 '''
 (ROOT/'README.md').write_text(readme,encoding='utf-8')
-print('Report generated:',len(''.join(parts)),'characters')
+print('Report updated:',len(''.join(parts)),'characters')

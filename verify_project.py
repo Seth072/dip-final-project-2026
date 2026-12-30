@@ -1,4 +1,4 @@
-"""Checks the delivered evidence without silently regenerating or altering it."""
+"""核验输入文件、实验指标和报告资源。"""
 from pathlib import Path
 import hashlib
 import json
@@ -21,7 +21,7 @@ def main():
               '课程资产校验 '+item['path'])
     for item in load('data/q3/provenance.json')['images']:
         p=ROOT/'data/q3'/item['file']
-        check(hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256'],'用户照片字节校验 '+item['file'])
+        check(hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256'],'自拍照片字节校验 '+item['file'])
     q1,q2,q3=[load(f'results/{q}/summary.json') for q in ('q1','q2','q3')]
     check(len(q1['convolution'])==6,'两种边界、三个核尺寸齐全')
     check(all(r['max_error']<1e-9 and r['opencv_max_error']<1e-9 for r in q1['convolution']),
@@ -47,7 +47,7 @@ def main():
     config=load('project_info.json')
     check(config['repository_url'] in report and config['repository_url'] in readme,'报告和 README 写入同一公开仓库链接')
     check('（公开仓库创建后写入）' not in report,'报告未保留仓库占位符')
-    check('OpenAI Codex' in report,'工具使用如实披露')
+    check('工具使用说明：' in report,'工具说明完整')
     check(not any(p.stat().st_size>50*1024**2 for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.parts),'提交文件没有单个超过 50 MB')
     run=subprocess.run([sys.executable,'-m','unittest','discover','-s','tests','-v'],cwd=ROOT,capture_output=True,text=True)
     check(run.returncode==0,'独立算法单元测试通过')

@@ -1,4 +1,4 @@
-"""Independent, small numerical fixtures target sign, connectivity and geometry."""
+"""使用数值用例检查卷积方向、边缘连通和几何变换。"""
 import unittest
 import cv2
 import numpy as np

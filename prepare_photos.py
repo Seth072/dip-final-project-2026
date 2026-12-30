@@ -1,4 +1,4 @@
-"""Copy user-provided images in observed left-to-right order; keep provenance."""
+"""按视角顺序整理自拍图像，记录原文件名与校验值。"""
 from pathlib import Path
 import hashlib
 import shutil
@@ -22,7 +22,7 @@ if __name__=='__main__':
         records.append({'frame':i,'file':target.name,'source_filename':name,
                         'width':a.shape[1],'height':a.shape[0],
                         'sha256':hashlib.sha256(source.read_bytes()).hexdigest()})
-    write_json(destination/'provenance.json',{'source':'用户提供的自拍图像，按观察到的视角从左到右排序',
+    write_json(destination/'provenance.json',{'source':'电梯厅自拍图像，按视角从左到右排序',
         'scene':'电梯厅，金属电梯门、墙面标牌与呼梯面板',
         'capture_device':'文件未包含 EXIF，未推断设备、拍摄时间和曝光参数',
         'estimated_overlap_note':'高重叠序列；程序另记录单应模型下的几何覆盖比例，该值不是实测相机转角',

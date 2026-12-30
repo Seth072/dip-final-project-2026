@@ -1,4 +1,4 @@
-"""Normalized DLT, robust RANSAC, global transforms and bilinear inverse warp."""
+"""归一化 DLT、RANSAC、坐标链与双线性逆向映射。"""
 import itertools
 import numpy as np
 

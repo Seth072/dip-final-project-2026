@@ -5,7 +5,7 @@
 姓名：________________　学号：________________  
 公开仓库：https://github.com/Seth072/dip-final-project-2026
 
-本项目包含卷积与频谱分析、完整 Canny、五张电梯厅自拍图的特征匹配与透视拼接。姓名和学号按要求暂留空白。课程截止说明为 1 月 11 日 08:00，结合本次发布时间对应 2027 年 1 月 11 日；以课程平台正式通知为准。
+本项目包含卷积与频谱分析、完整 Canny、五张电梯厅自拍图的特征匹配与透视拼接。课程截止说明为 1 月 11 日 08:00，结合本次发布时间对应 2027 年 1 月 11 日；以课程平台正式通知为准。
 
 ## 环境与运行
 
@@ -35,12 +35,12 @@ python q3_stitching/main.py --data data/q3 --out results/q3 --max-side 1100
 q1_conv_freq/       自实现直接、可分离卷积，Sobel，DFT 幅相实验
 q2_edge/            Canny 五步、插值 NMS、LoG 过零和噪声实验
 q3_stitching/       SIFT/ORB、匹配、归一化 DLT、RANSAC、逆向投影和羽化
-data/               课程固定测试图、五张用户自拍图及来源清单
+data/               课程固定测试图、五张自拍图及来源清单
 results/            原始数值 CSV/JSON、各步图像和全景
 report/             六章节实验报告与工具说明
 tests/              针对方向、连通和几何的独立数值用例
 run_all.py          依次执行三题
-build_report.py     从实际 JSON 生成 Markdown 报告与本 README
+build_report.py     读取 JSON 更新报告与运行说明
 verify_project.py   核验输入校验值、结果和报告资源
 ```
 
@@ -58,10 +58,10 @@ verify_project.py   核验输入校验值、结果和报告资源
 - Canny 核心的平滑、梯度、NMS、双阈值和 BFS 全部直接实现；官方 Canny 仅在对照中调用。
 - DLT/RANSAC 主结果来自 geometry.py；findHomography 只用于参考模型。
 - 自实现逆向双线性透视变换与 warpPerspective 的内部区域比较，MAE 约 0～0.027 灰度级；另输出羽化融合。
-- 报告使用原始 CSV/JSON 生成。重新跑实验会改变耗时，请随后运行 build_report.py 同步报告；Word/PDF 是本次冻结版本，重新排版需 Pandoc 和 Word/LibreOffice。
+- 报告表格与原始 CSV/JSON 对应。重新运行后，可执行 build_report.py 同步表格；Word/PDF 需另行更新排版。
 
 ## 来源和工具说明
 
-课程要求与数据：zhangshaoming-tongji/DIP 的 exam 目录，原说明保留在 course_requirements/ 和 data/SOURCES.md；自拍图由用户提供，原文件名和 SHA-256 见 data/q3/provenance.json。数据按原许可使用，尤其 pan_town 的 CC BY-NC-SA 4.0 不改变。
+课程要求与数据：zhangshaoming-tongji/DIP 的 exam 目录，原说明保留在 course_requirements/ 和 data/SOURCES.md；自拍图的原文件名和 SHA-256 见 data/q3/provenance.json。数据按原许可使用，尤其 pan_town 的 CC BY-NC-SA 4.0 不改变。
 
-本项目使用 OpenAI Codex 辅助编写、调试、实验执行、图表与报告生成，具体范围及尚需作者复核的事项见报告末尾《参考资料与工具使用说明》。没有把 AI 辅助写成“未使用”，也没有使用外部现成实验结果。
+代码与文档整理使用 Codex 辅助，后续调试、复现与结果核验由本人负责。

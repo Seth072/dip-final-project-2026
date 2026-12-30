@@ -11,13 +11,13 @@
   },
   {
     "path": "build_report.py",
-    "bytes": 49455,
-    "sha256": "3228fd0a25524082e56806aa5ca6a309dff66bdf4e2841f63dc4ab38ab3d285f"
+    "bytes": 48436,
+    "sha256": "413429cab31c88762f7517928d0af960424e75db3af071a75a67a06d82ee7fc9"
   },
   {
     "path": "common.py",
-    "bytes": 3372,
-    "sha256": "5aff98148eac472fbed00847d5658843bc909d7518d7023b83f662fa34dad367"
+    "bytes": 3333,
+    "sha256": "acc5e66267e22c32a04f9f27a0018361e4ea79fa4a44673e81ad84cbaa41b7e4"
   },
   {
     "path": "course_requirements/asset_manifest.json",
@@ -96,8 +96,8 @@
   },
   {
     "path": "data/q3/provenance.json",
-    "bytes": 1680,
-    "sha256": "ad32347180fd65808973e843801b84c448e9085dae1bedd2b79d128c1259056b"
+    "bytes": 1662,
+    "sha256": "45afb6e964daf2a302120bc212c1537400197c0cd8be93a44aca5f60319bc023"
   },
   {
     "path": "data/SOURCES.md",
@@ -106,8 +106,8 @@
   },
   {
     "path": "prepare_photos.py",
-    "bytes": 1498,
-    "sha256": "f188cf1fc7a859d35a87713578204330bdab3e1b50a4dea2ae31343c98badd7a"
+    "bytes": 1474,
+    "sha256": "454bc1c6f576476938217da7f63f168758a24a1ec7b13eec24aa787d22cc9c1c"
   },
   {
     "path": "project_info.json",
@@ -121,8 +121,8 @@
   },
   {
     "path": "q1_conv_freq/core.py",
-    "bytes": 2841,
-    "sha256": "8e92a69ea7a1205375423afdce7b37f535abd529577cc715d772e3d913554547"
+    "bytes": 2837,
+    "sha256": "20c3fb13ebbb822e4ad838c264bfe63837b25b8d530bc8157c74533832898b98"
   },
   {
     "path": "q1_conv_freq/main.py",
@@ -136,8 +136,8 @@
   },
   {
     "path": "q2_edge/core.py",
-    "bytes": 4694,
-    "sha256": "f428ee9b1d1de47dfc06848bea5e6d7a6e4dae74b954d9e537b5481af5e9003b"
+    "bytes": 4659,
+    "sha256": "07bb257e02631e55830701907abd10a79b566f27fc3c715c67cac8834a8fb56c"
   },
   {
     "path": "q2_edge/main.py",
@@ -151,8 +151,8 @@
   },
   {
     "path": "q3_stitching/geometry.py",
-    "bytes": 7762,
-    "sha256": "f2f8e32327f7607c290510db8dc7d53074a74a3a44accce8c3f0ea81831f3df2"
+    "bytes": 7748,
+    "sha256": "6764689c6432188c2412e4362cd5fb34ba663bba8f12714d8ae459e62a61cb2d"
   },
   {
     "path": "q3_stitching/main.py",
@@ -161,8 +161,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4242,
-    "sha256": "470376bd1c3e4ce978a1adbe39f1c11219f3db99c62877997fa3c55da4c21447"
+    "bytes": 3928,
+    "sha256": "0ada8ccb38cac650a5e73375a7ba783bdd67d79f977588bd30c20782a4b35cfb"
   },
   {
     "path": "record_environment.py",
@@ -171,18 +171,18 @@
   },
   {
     "path": "report/report.docx",
-    "bytes": 13721896,
-    "sha256": "18d73d381172d7bbe3a218c95578692ad69f7a13e961599ca1ff54a66e3e5c59"
+    "bytes": 13721509,
+    "sha256": "1ac91935f411b9cb37dc86e56313f9a3700a8dc3a5a094b0d718ced6eead0e36"
   },
   {
     "path": "report/report.md",
-    "bytes": 47596,
-    "sha256": "a45690112d090aa31dbdeb713119e0aae9b3f389899b7756f85adb9cfbfc26f1"
+    "bytes": 46930,
+    "sha256": "465aa93d25807b8ac411421c2a2a8857c72768e42b5530326aaf6c3c9a83b8fd"
   },
   {
     "path": "report/report.pdf",
-    "bytes": 3353929,
-    "sha256": "bd6a4660fe4b41d062d95e8b53161bd4fb55a9a7ae590fa79f15723a055216a8"
+    "bytes": 3350925,
+    "sha256": "6c9d041df46e911d481d30fad405061bc85b216d9d23f460ed10fb605b6c83dc"
   },
   {
     "path": "requirements.txt",
@@ -617,36 +617,36 @@
   {
     "path": "results/test_output.txt",
     "bytes": 1418,
-    "sha256": "f3db87cb5ffbfbdf7009690608ac87277ec673aeb99c4144b3e07070ec3b914f"
+    "sha256": "d4cc186a4768badb39ff90fe6e88665587181a1737f16fe267e55c70363ba4d8"
   },
   {
     "path": "results/verification.json",
-    "bytes": 6551,
-    "sha256": "d93d71f56d60f909a98eba6aa8733a03b47f6f9cd68be5c7ccefcf55cd2ca184"
+    "bytes": 6545,
+    "sha256": "efc79b72d4e7c7e5126d356f2ee1d8c832dbd166cae070e8f941e77778f0bb4f"
   },
   {
     "path": "run_all.py",
-    "bytes": 529,
-    "sha256": "5346d84d128c7d16ba81afd1436ff8b09248054c9a35b30dde356307446e7ea8"
+    "bytes": 495,
+    "sha256": "b87f57e4669dc2dc045a25522120a4781f306ae485b429ad05071cf3fa60c2a2"
   },
   {
     "path": "tests/test_algorithms.py",
-    "bytes": 4014,
-    "sha256": "08e217979f01b58f2bc0fc18a72ffcefa6688c5a6ddd7628bc0da88a49ecb224"
+    "bytes": 4006,
+    "sha256": "36b4de698015e0464741cdde2ba1d1d2fd0ceac15d429677d348271304ad4144"
   },
   {
     "path": "verify_project.py",
-    "bytes": 3939,
-    "sha256": "fa90b43747789b0a70e1c5e57db62103272acfa30d12929d3db5d1cbccda98f3"
+    "bytes": 3918,
+    "sha256": "3db5af19dd062087a5d7179795513e38cfad2da99da7ee8687c65feb75e92c48"
   },
   {
     "path": "交付说明.md",
-    "bytes": 2104,
-    "sha256": "8360649f4b54feb56687b9469fd0837f86c35f4fc2625b7f607229053149bf5c"
+    "bytes": 1868,
+    "sha256": "eaa22025e691e102514b48170f9d13d90b3c191d0961b5336f7fdda6fabbb2f2"
   },
   {
     "path": "答辩与复现笔记.md",
-    "bytes": 5878,
-    "sha256": "7f62d7f861a32de037947a026c36623c27941d10e3f5232d4892d586635b76e8"
+    "bytes": 5848,
+    "sha256": "3a7bba7fed096e0a51a205656cc51f2ade6905d1f0c9087d5171b37baed2bbbc"
   }
 ]
