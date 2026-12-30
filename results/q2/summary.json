@@ -1,0 +1,241 @@
+{
+  "operators": [
+    {
+      "image": "building",
+      "sigma": 1.5,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.06144393241167435,
+      "reference_fraction": 0.06165130568356375,
+      "iou": 0.973343183427217,
+      "precision": 0.98815625,
+      "recall": 0.9848324405132677,
+      "image_api_iou": 0.9236987618704171
+    },
+    {
+      "image": "pan_town",
+      "sigma": 1.5,
+      "low": 30,
+      "high": 75,
+      "edge_fraction": 0.03293609619140625,
+      "reference_fraction": 0.032657623291015625,
+      "iou": 0.9346309630963097,
+      "precision": 0.9621264767199444,
+      "recall": 0.9703305688587782,
+      "image_api_iou": 0.8022399668153064
+    }
+  ],
+  "nms": [
+    {
+      "image": "building",
+      "method": "NMS4",
+      "edge_fraction": 0.06144393241167435,
+      "reference_fraction": 0.06165130568356375,
+      "iou": 0.973343183427217,
+      "precision": 0.98815625,
+      "recall": 0.9848324405132677
+    },
+    {
+      "image": "building",
+      "method": "NMS插值",
+      "edge_fraction": 0.05906874039938556,
+      "reference_fraction": 0.06165130568356375,
+      "iou": 0.8458896065766295,
+      "precision": 0.9365471507980366,
+      "recall": 0.8973153108259624
+    },
+    {
+      "image": "pan_town",
+      "method": "NMS4",
+      "edge_fraction": 0.03293609619140625,
+      "reference_fraction": 0.032657623291015625,
+      "iou": 0.9346309630963097,
+      "precision": 0.9621264767199444,
+      "recall": 0.9703305688587782
+    },
+    {
+      "image": "pan_town",
+      "method": "NMS插值",
+      "edge_fraction": 0.029193878173828125,
+      "reference_fraction": 0.032657623291015625,
+      "iou": 0.7380212241397792,
+      "precision": 0.8996471971775775,
+      "recall": 0.8042284779815442
+    }
+  ],
+  "noise": [
+    {
+      "experiment": "sigma",
+      "noise": 15,
+      "sigma": 0.8,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.12836789554531491,
+      "reference_fraction": 0.09305491551459294,
+      "iou": 0.43930354468297556,
+      "precision": 0.5264756035540132,
+      "recall": 0.7262653983451293,
+      "iou_fixed_baseline": 0.29664996458459036
+    },
+    {
+      "experiment": "sigma",
+      "noise": 15,
+      "sigma": 1.5,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.0625057603686636,
+      "reference_fraction": 0.06144393241167435,
+      "iou": 0.6946158086787598,
+      "precision": 0.8128283107547691,
+      "recall": 0.826875,
+      "iou_fixed_baseline": 0.6946158086787598
+    },
+    {
+      "experiment": "sigma",
+      "noise": 15,
+      "sigma": 3.0,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.034604454685099845,
+      "reference_fraction": 0.03592933947772657,
+      "iou": 0.787890586975567,
+      "precision": 0.8982354899567195,
+      "recall": 0.8651132962804617,
+      "iou_fixed_baseline": 0.20601779299370734
+    },
+    {
+      "experiment": "threshold",
+      "noise": 15,
+      "sigma": 1.5,
+      "low": 20,
+      "high": 50,
+      "edge_fraction": 0.09984062980030722,
+      "reference_fraction": 0.08896505376344085,
+      "iou": 0.5700394385987322,
+      "precision": 0.6865973036905976,
+      "recall": 0.7705307232426133,
+      "iou_fixed_baseline": 0.48085398963365183
+    },
+    {
+      "experiment": "threshold",
+      "noise": 15,
+      "sigma": 1.5,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.0625057603686636,
+      "reference_fraction": 0.06144393241167435,
+      "iou": 0.6946158086787598,
+      "precision": 0.8128283107547691,
+      "recall": 0.826875,
+      "iou_fixed_baseline": 0.6946158086787598
+    },
+    {
+      "experiment": "threshold",
+      "noise": 15,
+      "sigma": 1.5,
+      "low": 60,
+      "high": 150,
+      "edge_fraction": 0.04826996927803379,
+      "reference_fraction": 0.04876536098310292,
+      "iou": 0.7316931090018162,
+      "precision": 0.8493973507299415,
+      "recall": 0.8407685947159114,
+      "iou_fixed_baseline": 0.6180268448773858
+    },
+    {
+      "experiment": "sigma",
+      "noise": 30,
+      "sigma": 0.8,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.2739324116743472,
+      "reference_fraction": 0.09305491551459294,
+      "iou": 0.18344158859697463,
+      "precision": 0.20766276005158976,
+      "recall": 0.6113117223448816,
+      "iou_fixed_baseline": 0.1297654622837997
+    },
+    {
+      "experiment": "sigma",
+      "noise": 30,
+      "sigma": 1.5,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.06701996927803379,
+      "reference_fraction": 0.06144393241167435,
+      "iou": 0.519889138780981,
+      "precision": 0.6556555122622049,
+      "recall": 0.71515625,
+      "iou_fixed_baseline": 0.519889138780981
+    },
+    {
+      "experiment": "sigma",
+      "noise": 30,
+      "sigma": 3.0,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.033604070660522276,
+      "reference_fraction": 0.03592933947772657,
+      "iou": 0.6627485192157583,
+      "precision": 0.8247528712644991,
+      "recall": 0.7713766566908935,
+      "iou_fixed_baseline": 0.1982812878237715
+    },
+    {
+      "experiment": "threshold",
+      "noise": 30,
+      "sigma": 1.5,
+      "low": 20,
+      "high": 50,
+      "edge_fraction": 0.1528648233486943,
+      "reference_fraction": 0.08896505376344085,
+      "iou": 0.3165624803997408,
+      "precision": 0.3803823544189318,
+      "recall": 0.6535946301771955,
+      "iou_fixed_baseline": 0.2706862789744524
+    },
+    {
+      "experiment": "threshold",
+      "noise": 30,
+      "sigma": 1.5,
+      "low": 40,
+      "high": 100,
+      "edge_fraction": 0.06701996927803379,
+      "reference_fraction": 0.06144393241167435,
+      "iou": 0.519889138780981,
+      "precision": 0.6556555122622049,
+      "recall": 0.71515625,
+      "iou_fixed_baseline": 0.519889138780981
+    },
+    {
+      "experiment": "threshold",
+      "noise": 30,
+      "sigma": 1.5,
+      "low": 60,
+      "high": 150,
+      "edge_fraction": 0.050088325652841784,
+      "reference_fraction": 0.04876536098310292,
+      "iou": 0.5770562107520294,
+      "precision": 0.7221498121597791,
+      "recall": 0.7417411505295901,
+      "iou_fixed_baseline": 0.5076308139534884
+    }
+  ],
+  "noise_statistics": [
+    {
+      "sigma_set": 15,
+      "mean_error": -0.22346966205837174,
+      "actual_std": 14.301514999447349,
+      "rmse": 14.30326081595655,
+      "psnr_db": 25.022102449673284
+    },
+    {
+      "sigma_set": 30,
+      "mean_error": -1.0478629032258064,
+      "actual_std": 27.28619954696871,
+      "rmse": 27.30631250060968,
+      "psnr_db": 19.405542486708022
+    }
+  ],
+  "baseline_note": "IoU uses clean output with the same parameters; fixed baseline IoU also saved."
+}

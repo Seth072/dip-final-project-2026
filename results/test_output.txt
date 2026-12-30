@@ -1,0 +1,17 @@
+test_chain_direction_and_inverse (test_algorithms.AlgorithmTests.test_chain_direction_and_inverse) ... ok
+test_fft_odd_and_even_roundtrip (test_algorithms.AlgorithmTests.test_fft_odd_and_even_roundtrip) ... ok
+test_gaussian_constant_preservation (test_algorithms.AlgorithmTests.test_gaussian_constant_preservation) ... ok
+test_hysteresis_long_diagonal_and_island (test_algorithms.AlgorithmTests.test_hysteresis_long_diagonal_and_island) ... ok
+test_inverse_warp_black_is_valid (test_algorithms.AlgorithmTests.test_inverse_warp_black_is_valid) ... ok
+test_inverse_warp_fractional_translation (test_algorithms.AlgorithmTests.test_inverse_warp_fractional_translation) ... ok
+test_nonsymmetric_convolution_orientation (test_algorithms.AlgorithmTests.test_nonsymmetric_convolution_orientation) ... ok
+test_normalized_dlt_large_coordinates (test_algorithms.AlgorithmTests.test_normalized_dlt_large_coordinates) ... ok
+test_ransac_with_outliers (test_algorithms.AlgorithmTests.test_ransac_with_outliers) ... ok
+test_separable_all_borders (test_algorithms.AlgorithmTests.test_separable_all_borders) ... ok
+test_sobel_positive_ramp (test_algorithms.AlgorithmTests.test_sobel_positive_ramp) ... ok
+test_zero_crossing_requires_contrast (test_algorithms.AlgorithmTests.test_zero_crossing_requires_contrast) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.151s
+
+OK

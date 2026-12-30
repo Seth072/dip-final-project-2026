@@ -1,0 +1,259 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "description": "课程资产校验 course_requirements/README_template.md"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/SOURCES.md"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q1/cameraman_256.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q1/lena_256.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q1/lena_512.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q2/building.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q2/building_noise_s15.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q2/building_noise_s30.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 data/q2/pan_town.png"
+    },
+    {
+      "passed": true,
+      "description": "课程资产校验 course_requirements/期末大作业考试题.md"
+    },
+    {
+      "passed": true,
+      "description": "用户照片字节校验 01.jpg"
+    },
+    {
+      "passed": true,
+      "description": "用户照片字节校验 02.jpg"
+    },
+    {
+      "passed": true,
+      "description": "用户照片字节校验 03.jpg"
+    },
+    {
+      "passed": true,
+      "description": "用户照片字节校验 04.jpg"
+    },
+    {
+      "passed": true,
+      "description": "用户照片字节校验 05.jpg"
+    },
+    {
+      "passed": true,
+      "description": "两种边界、三个核尺寸齐全"
+    },
+    {
+      "passed": true,
+      "description": "卷积双实现与独立 OpenCV 基准误差小于 1e-9"
+    },
+    {
+      "passed": true,
+      "description": "两幅频谱往返误差小于 1e-9"
+    },
+    {
+      "passed": true,
+      "description": "两场景算子对比与十二组含噪实验齐全"
+    },
+    {
+      "passed": true,
+      "description": "Canny 各步图像齐全"
+    },
+    {
+      "passed": true,
+      "description": "五张自拍图和四个相邻单应模型齐全"
+    },
+    {
+      "passed": true,
+      "description": "每对都有至少四个内点且内点平均残差满足阈值"
+    },
+    {
+      "passed": true,
+      "description": "四对图像各有三档比值阈值实验"
+    },
+    {
+      "passed": true,
+      "description": "逆向插值内部区域与库函数 MAE 小于 0.2 灰度级"
+    },
+    {
+      "passed": true,
+      "description": "使用中间第 3 帧作基准"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/inputs.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q1/timing.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q1/boundary_comparison.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q1/sobel_gradients.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q1/spectra.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q1/reconstructions.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q1/phase_swap.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q2/canny_steps.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q2/building_crops.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q2/pan_town_crops.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q2/noise_sigma.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q2/noise_threshold.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q2/noise_curves.png"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/keypoints.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/matches_1_2.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/matches_2_3.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/matches_3_4.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/matches_4_5.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/ransac_vs_ordinary.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/panorama.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/panorama_feather.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告资源 ../results/q3/seam_crops.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 一、摘要"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 二、方法"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 三、实验"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 四、结果分析"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 五、结论"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 六、展望"
+    },
+    {
+      "passed": true,
+      "description": "报告章节 参考资料与工具使用说明"
+    },
+    {
+      "passed": true,
+      "description": "README 资源 report/report.md"
+    },
+    {
+      "passed": true,
+      "description": "README 资源 report/report.pdf"
+    },
+    {
+      "passed": true,
+      "description": "README 资源 report/report.docx"
+    },
+    {
+      "passed": true,
+      "description": "README 资源 results/q3/panorama.jpg"
+    },
+    {
+      "passed": true,
+      "description": "报告和 README 写入同一公开仓库链接"
+    },
+    {
+      "passed": true,
+      "description": "报告未保留仓库占位符"
+    },
+    {
+      "passed": true,
+      "description": "工具使用如实披露"
+    },
+    {
+      "passed": true,
+      "description": "提交文件没有单个超过 50 MB"
+    },
+    {
+      "passed": true,
+      "description": "独立算法单元测试通过"
+    }
+  ],
+  "failure_count": 0,
+  "unit_tests": 12
+}

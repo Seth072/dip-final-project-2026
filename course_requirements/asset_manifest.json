@@ -1,0 +1,72 @@
+[
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/README_template.md",
+    "git_blob_sha": "224acf7868d349ee011f9e811bd44d1fc0f92086",
+    "path": "course_requirements/README_template.md",
+    "bytes": 7168,
+    "sha256": "fbec369b821377a1d5fa12eac0cbab1695c777c1a7aab266f3e6f29999eeb738"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/SOURCES.md",
+    "git_blob_sha": "1edc3529fbf8e0b99ab9379e67e307976c694a91",
+    "path": "data/SOURCES.md",
+    "bytes": 4032,
+    "sha256": "4788b74a1c24169032148cfbe2f88d9ee8d84534c08cd69e885e576721afd395"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q1/cameraman_256.png",
+    "git_blob_sha": "4b86e319e4f0237abbd3600a4e883da7358c18ea",
+    "path": "data/q1/cameraman_256.png",
+    "bytes": 37722,
+    "sha256": "a6e7f46d4f1ac559ffd78cbe0822ba6de1f351303ca3fab9f023015add41a1fa"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q1/lena_256.png",
+    "git_blob_sha": "b20e2a2189fe5a88353f2987b75c34321a60bcaa",
+    "path": "data/q1/lena_256.png",
+    "bytes": 44849,
+    "sha256": "dccbae36ae345b80a9daf4a6909579bd51f453928306d048afc05df5ece69565"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q1/lena_512.png",
+    "git_blob_sha": "1df4e6473ebeb3667cda5fc7523d5ef81faa20d8",
+    "path": "data/q1/lena_512.png",
+    "bytes": 159875,
+    "sha256": "44205315e3dd9771505a437ad7d5f102e8dcc0afb8655dd2e69a73a58a925516"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q2/building.png",
+    "git_blob_sha": "d19ec01cfca03cf68de85168619ff4f3cfcb0136",
+    "path": "data/q2/building.png",
+    "bytes": 313929,
+    "sha256": "883fafb3e4a5a4ca51199fc0319b173ebb359cbea99d1eaf1e45c7585334240a"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q2/building_noise_s15.png",
+    "git_blob_sha": "d9642815a77015727619e92713cc44634de6b135",
+    "path": "data/q2/building_noise_s15.png",
+    "bytes": 431659,
+    "sha256": "92574508c8e0d6f8167db7672b480c71a0845c6c486d7f8509da97d31c222c6f"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q2/building_noise_s30.png",
+    "git_blob_sha": "b07dd6667acd3ebc93fbf574258ca6f9de4b99a1",
+    "path": "data/q2/building_noise_s30.png",
+    "bytes": 479473,
+    "sha256": "22acdffc0db258dc4bd5e0d9251a4451fc6ab2f708cbe51410356ddcb9b97ca8"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/data/q2/pan_town.png",
+    "git_blob_sha": "dc3289a7b6257d6adfd80aac877830a559a8ae5c",
+    "path": "data/q2/pan_town.png",
+    "bytes": 157857,
+    "sha256": "3ccb9c5af70c50f9b163165e20bec95a0960bc5049439ec5b4b351fe46255d01"
+  },
+  {
+    "source": "https://github.com/zhangshaoming-tongji/DIP/blob/main/exam/%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%E8%80%83%E8%AF%95%E9%A2%98.md",
+    "git_blob_sha": "537fb22cb56a26c6301c092714a22089e28d2a8a",
+    "path": "course_requirements/期末大作业考试题.md",
+    "bytes": 30133,
+    "sha256": "89fcefccb107a743683bbf2a34aebd1cdbdd9fe3dabf4c9bb8f8c75a267af7b9"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "convolution": [
+    {
+      "border": "zero",
+      "k": 5,
+      "sigma": 0.6666666666666666,
+      "kernel_sum": 1.0000000000000002,
+      "max_error": 1.4210854715202004e-13,
+      "rmse": 2.8855501887142004e-14,
+      "direct_ms": 5.835179999121465,
+      "separable_ms": 4.193820001091808,
+      "direct_std_ms": 1.1114643350437732,
+      "separable_std_ms": 1.446716246868791,
+      "speedup": 1.391375881082724,
+      "theoretical_speedup": 2.5,
+      "opencv_max_error": 0.0,
+      "repeats": 5
+    },
+    {
+      "border": "zero",
+      "k": 15,
+      "sigma": 2.3333333333333335,
+      "kernel_sum": 1.0,
+      "max_error": 3.979039320256561e-13,
+      "rmse": 6.91664242055392e-14,
+      "direct_ms": 45.925839999108575,
+      "separable_ms": 5.732079999870621,
+      "direct_std_ms": 2.4352328059329893,
+      "separable_std_ms": 0.4374373400088089,
+      "speedup": 8.012072406551404,
+      "theoretical_speedup": 7.5,
+      "opencv_max_error": 4.263256414560601e-13,
+      "repeats": 5
+    },
+    {
+      "border": "zero",
+      "k": 31,
+      "sigma": 5.0,
+      "kernel_sum": 1.0000000000000002,
+      "max_error": 7.958078640513122e-13,
+      "rmse": 1.3627552384916202e-13,
+      "direct_ms": 189.09289999864995,
+      "separable_ms": 9.803360000660177,
+      "direct_std_ms": 7.833284607814737,
+      "separable_std_ms": 0.6383615921941875,
+      "speedup": 19.288580648462982,
+      "theoretical_speedup": 15.5,
+      "opencv_max_error": 7.673861546209082e-13,
+      "repeats": 5
+    },
+    {
+      "border": "replicate",
+      "k": 5,
+      "sigma": 0.6666666666666666,
+      "kernel_sum": 1.0000000000000002,
+      "max_error": 1.4210854715202004e-13,
+      "rmse": 2.896516072321656e-14,
+      "direct_ms": 4.891299999144394,
+      "separable_ms": 1.994919999560807,
+      "direct_std_ms": 0.32597799251320414,
+      "separable_std_ms": 0.13940266171430427,
+      "speedup": 2.4518777696455203,
+      "theoretical_speedup": 2.5,
+      "opencv_max_error": 0.0,
+      "repeats": 5
+    },
+    {
+      "border": "replicate",
+      "k": 15,
+      "sigma": 2.3333333333333335,
+      "kernel_sum": 1.0,
+      "max_error": 3.979039320256561e-13,
+      "rmse": 6.99824118395664e-14,
+      "direct_ms": 41.57913999952143,
+      "separable_ms": 4.617780000262428,
+      "direct_std_ms": 1.0534587642427213,
+      "separable_std_ms": 0.3618241359157361,
+      "speedup": 9.00414051712262,
+      "theoretical_speedup": 7.5,
+      "opencv_max_error": 4.263256414560601e-13,
+      "repeats": 5
+    },
+    {
+      "border": "replicate",
+      "k": 31,
+      "sigma": 5.0,
+      "kernel_sum": 1.0000000000000002,
+      "max_error": 8.242295734817162e-13,
+      "rmse": 1.39904738314377e-13,
+      "direct_ms": 186.614399998507,
+      "separable_ms": 9.903660000418313,
+      "direct_std_ms": 8.27134227899563,
+      "separable_std_ms": 0.6414733386696576,
+      "speedup": 18.842973202899206,
+      "theoretical_speedup": 15.5,
+      "opencv_max_error": 8.242295734817162e-13,
+      "repeats": 5
+    }
+  ],
+  "fourier": [
+    {
+      "image": "Lena",
+      "max_error": 8.526512829121202e-14,
+      "imaginary_max": 6.134780124040625e-14,
+      "centering_equivalence_error": 0.0,
+      "phase_only_min": -0.03270372116562383,
+      "phase_only_max": 0.03518736895243152,
+      "magnitude_only_min": 44.420639628675026,
+      "magnitude_only_max": 3652.112270560984
+    },
+    {
+      "image": "Cameraman",
+      "max_error": 1.2079226507921703e-13,
+      "imaginary_max": 8.199248095274973e-14,
+      "centering_equivalence_error": 0.0,
+      "phase_only_min": -0.03584287309345917,
+      "phase_only_max": 0.042896537228320125,
+      "magnitude_only_min": 15.165849728638236,
+      "magnitude_only_max": 4165.784371473133
+    }
+  ]
+}

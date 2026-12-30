@@ -1,0 +1,22 @@
+[
+  {
+    "image": "Lena",
+    "max_error": 8.526512829121202e-14,
+    "imaginary_max": 6.134780124040625e-14,
+    "centering_equivalence_error": 0.0,
+    "phase_only_min": -0.03270372116562383,
+    "phase_only_max": 0.03518736895243152,
+    "magnitude_only_min": 44.420639628675026,
+    "magnitude_only_max": 3652.112270560984
+  },
+  {
+    "image": "Cameraman",
+    "max_error": 1.2079226507921703e-13,
+    "imaginary_max": 8.199248095274973e-14,
+    "centering_equivalence_error": 0.0,
+    "phase_only_min": -0.03584287309345917,
+    "phase_only_max": 0.042896537228320125,
+    "magnitude_only_min": 15.165849728638236,
+    "magnitude_only_max": 4165.784371473133
+  }
+]
