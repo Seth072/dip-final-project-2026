@@ -12,6 +12,6 @@ test_sobel_positive_ramp (test_algorithms.AlgorithmTests.test_sobel_positive_ram
 test_zero_crossing_requires_contrast (test_algorithms.AlgorithmTests.test_zero_crossing_requires_contrast) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.158s
+Ran 12 tests in 0.159s
 
 OK
